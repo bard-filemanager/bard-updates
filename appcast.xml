@@ -3,6 +3,21 @@
     <channel>
         <title>Bard</title>
         <item>
+            <title>1.2</title>
+            <pubDate>Mon, 28 Dec 2026 13:08:52 -0500</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Bard 1.2</h3>
+<ul>
+<li>Dragging several selected files out of Bard now brings all of them along.</li>
+<li>Scrolling through long folders is smoother.</li>
+<li>In the video window, the sound button now only appears while cutting.</li>
+</ul>
+]]></description>
+            <enclosure url="https://bard-filemanager.github.io/bard-updates/Bard-1.2.dmg" length="6392611" type="application/octet-stream" sparkle:edSignature="7MzrZZQkwm4/Ntv3BYMqcCqWO9wwYC22lojza5DdhHwVu9pTUq2V6NbYKvf1Q/dO3BuN8kHuhjbtF6MAlQ8CDg=="/>
+            </item>
+        <item>
             <title>1.1</title>
             <pubDate>Mon, 28 Dec 2026 03:27:21 -0500</pubDate>
             <sparkle:version>2</sparkle:version>
@@ -12,10 +27,7 @@
 <ul><li>Software updates test release.</li></ul>
 ]]></description>
             <enclosure url="https://bard-filemanager.github.io/bard-updates/Bard-1.1.dmg" length="6367604" type="application/octet-stream" sparkle:edSignature="wbnaOp1naXlhQiA+xiqD1B/hbjT7Ki0stliaUiQoi659HCQqUm7FeRuBayEw93XZoeaPkEqcn6c891LtB69gCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://bard-filemanager.github.io/bard-updates/Bard2-1.delta" sparkle:deltaFrom="1" length="7826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976400" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="G3mgey8d79bncumcAyT/toM1v08kgJD0Tpq49EELCanxCVhaD+PjqY4Yc2rCp0RSfXGn5AT7oZ5fZSEyzBlXCw=="/>
-            </sparkle:deltas>
-        </item>
+            </item>
         <item>
             <title>1.0</title>
             <pubDate>Mon, 28 Dec 2026 03:12:10 -0500</pubDate>
