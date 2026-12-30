@@ -3,6 +3,25 @@
     <channel>
         <title>Bard</title>
         <item>
+            <title>1.3</title>
+            <pubDate>Tue, 29 Dec 2026 20:59:45 -0500</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Bard 1.3</h3>
+<ul>
+<li>Tags now appear in the sidebar: click a colour to see every file with that tag.</li>
+<li>Changes made by other apps (downloads, edits, tags, renames) now show up in Bard on their own.</li>
+<li>Previews: arrow keys no longer wait for large documents to load.</li>
+<li>Safer copying, moving, compressing and deleting, with clearer messages when something can't be done.</li>
+<li>Paste skips files that are gone, and Edit &#9656; Move Item Here (&#8997;&#8984;V) moves instead of copies.</li>
+<li>Opening a file now tells you when no app can open it.</li>
+<li>New Service: Show in Bard.</li>
+</ul>
+]]></description>
+            <enclosure url="https://bard-filemanager.github.io/bard-updates/Bard-1.3.dmg" length="6731048" type="application/octet-stream" sparkle:edSignature="xUWo2BRqFja4SuXYPBMbIukIJ89kGTSc+Btl/KS9mvF4IyTSZfB9JJc/jeofz3GLEMtrfkBpwp4Oc0UBv75SCg=="/>
+        </item>
+        <item>
             <title>1.2</title>
             <pubDate>Mon, 28 Dec 2026 13:08:52 -0500</pubDate>
             <sparkle:version>3</sparkle:version>
@@ -16,7 +35,7 @@
 </ul>
 ]]></description>
             <enclosure url="https://bard-filemanager.github.io/bard-updates/Bard-1.2.dmg" length="6392611" type="application/octet-stream" sparkle:edSignature="7MzrZZQkwm4/Ntv3BYMqcCqWO9wwYC22lojza5DdhHwVu9pTUq2V6NbYKvf1Q/dO3BuN8kHuhjbtF6MAlQ8CDg=="/>
-            </item>
+        </item>
         <item>
             <title>1.1</title>
             <pubDate>Mon, 28 Dec 2026 03:27:21 -0500</pubDate>
@@ -27,14 +46,6 @@
 <ul><li>Software updates test release.</li></ul>
 ]]></description>
             <enclosure url="https://bard-filemanager.github.io/bard-updates/Bard-1.1.dmg" length="6367604" type="application/octet-stream" sparkle:edSignature="wbnaOp1naXlhQiA+xiqD1B/hbjT7Ki0stliaUiQoi659HCQqUm7FeRuBayEw93XZoeaPkEqcn6c891LtB69gCg=="/>
-            </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 28 Dec 2026 03:12:10 -0500</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://bard-filemanager.github.io/bard-updates/Bard-1.0.dmg" length="6367584" type="application/octet-stream" sparkle:edSignature="csusY6NyxVPp0Z2BpdDS/82P9s6SL2qp08D7TzOj9MHS4UyP2ZBpjEW3usd/sG0bKQZP2eCLjZRa4NlTjFUOBg=="/>
         </item>
     </channel>
 </rss>
